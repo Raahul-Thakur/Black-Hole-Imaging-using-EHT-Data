@@ -1,0 +1,22 @@
+{
+  "n_runs_attempted": 72,
+  "n_success": 70,
+  "n_failures": 2,
+  "scientific_status": "CANDIDATE",
+  "summary_csv": "outputs\\20260526_001125_scientific_sweep\\sweep_summary.csv",
+  "ranked_csv": "outputs\\20260526_001125_scientific_sweep\\sweep_summary_ranked.csv",
+  "stability_csv": "outputs\\20260526_001125_scientific_sweep\\sweep_stability_summary.csv",
+  "academic_report": "outputs\\20260526_001125_scientific_sweep\\academic_results_report.md",
+  "failures": [
+    {
+      "run_dir": "outputs\\20260526_001125_scientific_sweep\\049_f1_p30_v200_n128_both_smooth_r0",
+      "uvfits": "L2V1_M87_2018_111_b3_casa_netcal_10s_StokesI.uvfits",
+      "error": "Unable to allocate 587. MiB for an array with shape (2349, 128, 128) and data type complex128"
+    },
+    {
+      "run_dir": "outputs\\20260526_001125_scientific_sweep\\050_f1_p50_v120_n128_both_smooth_r1",
+      "uvfits": "L2V1_M87_2018_111_b3_casa_netcal_10s_StokesI.uvfits",
+      "error": "Unable to allocate 587. MiB for an array with shape (16384, 2349) and data type complex128"
+    }
+  ]
+}

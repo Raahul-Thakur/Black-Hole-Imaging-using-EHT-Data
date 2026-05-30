@@ -1,0 +1,14 @@
+{
+  "failures": [
+    {
+      "run_dir": "outputs\\20260526_001125_scientific_sweep\\049_f1_p30_v200_n128_both_smooth_r0",
+      "uvfits": "L2V1_M87_2018_111_b3_casa_netcal_10s_StokesI.uvfits",
+      "error": "Unable to allocate 587. MiB for an array with shape (2349, 128, 128) and data type complex128"
+    },
+    {
+      "run_dir": "outputs\\20260526_001125_scientific_sweep\\050_f1_p50_v120_n128_both_smooth_r1",
+      "uvfits": "L2V1_M87_2018_111_b3_casa_netcal_10s_StokesI.uvfits",
+      "error": "Unable to allocate 587. MiB for an array with shape (16384, 2349) and data type complex128"
+    }
+  ]
+}

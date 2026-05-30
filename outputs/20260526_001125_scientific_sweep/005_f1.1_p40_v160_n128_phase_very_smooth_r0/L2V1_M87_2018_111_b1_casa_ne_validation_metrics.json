@@ -1,0 +1,348 @@
+{
+  "image_metrics": {
+    "total_flux_jy": 1.1207908570813112,
+    "peak_jy_per_pixel": 0.05322295523768626,
+    "min_jy_per_pixel": 2.7943381186763387e-18,
+    "centroid_ra_uas": -3.942702920736911,
+    "centroid_dec_uas": 4.886273238870871,
+    "centroid_offset_uas": 6.278580451510755,
+    "radial_peak_radius_uas": 8.75,
+    "estimated_ring_diameter_uas": 17.5,
+    "ring_width_uas": 7.5,
+    "central_depression_ratio": 0.024485562060461607,
+    "azimuthal_asymmetry": 770.1959880923304,
+    "clumpiness_score": 5.7648630099675024,
+    "flux_fraction_r_lt_15uas": 0.14899161878857825,
+    "flux_fraction_r_gt_50uas": 0.21265338213500976,
+    "compact90_radius_uas": 55.77644044000972,
+    "background_rms_jy_per_pixel": 0.00022533424725500265,
+    "dynamic_range_peak_to_outer_rms": 236.1955889352929
+  },
+  "plots": {
+    "display_png": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\L2V1_M87_2018_111_b1_casa_ne_recon.png",
+    "unblurred_png": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\recon_unblurred_fit_image.png",
+    "final_selfcal_amp_uvdist": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\final_selfcal_amp_uvdist_unblurred.png",
+    "final_selfcal_cphase_residuals": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\final_selfcal_closure_phase_residuals.png",
+    "final_selfcal_logcamp_residuals": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\final_selfcal_logcamp_residuals.png",
+    "original_amp_uvdist": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\original_amp_uvdist_unblurred.png",
+    "original_cphase_residuals": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\original_closure_phase_residuals.png",
+    "original_logcamp_residuals": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\original_logcamp_residuals.png"
+  },
+  "fits": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\L2V1_M87_2018_111_b1_casa_ne_recon.fits",
+  "final_selfcal_obs_unblurred_image": {
+    "chisq": {
+      "amp": 6.033907246495559,
+      "cphase": 1.4999553896394793,
+      "logcamp": 0.7032941051431663
+    },
+    "table_row": {
+      "label": "final_selfcal_obs_unblurred_image",
+      "total_flux_jy": 1.1207908570813112,
+      "peak_jy_per_pixel": 0.05322295523768626,
+      "min_jy_per_pixel": 2.7943381186763387e-18,
+      "centroid_ra_uas": -3.942702920736911,
+      "centroid_dec_uas": 4.886273238870871,
+      "centroid_offset_uas": 6.278580451510755,
+      "radial_peak_radius_uas": 8.75,
+      "estimated_ring_diameter_uas": 17.5,
+      "ring_width_uas": 7.5,
+      "central_depression_ratio": 0.024485562060461607,
+      "azimuthal_asymmetry": 770.1959880923304,
+      "clumpiness_score": 5.7648630099675024,
+      "flux_fraction_r_lt_15uas": 0.14899161878857825,
+      "flux_fraction_r_gt_50uas": 0.21265338213500976,
+      "compact90_radius_uas": 55.77644044000972,
+      "background_rms_jy_per_pixel": 0.00022533424725500265,
+      "dynamic_range_peak_to_outer_rms": 236.1955889352929,
+      "chi2_amp": 6.033907246495559,
+      "chi2_cphase": 1.4999553896394793,
+      "chi2_logcamp": 0.7032941051431663
+    }
+  },
+  "original_obs_unblurred_image": {
+    "chisq": {
+      "amp": 6.03390724649556,
+      "cphase": 1.499955389639479,
+      "logcamp": 0.7032941051431656
+    },
+    "table_row": {
+      "label": "original_obs_unblurred_image",
+      "total_flux_jy": 1.1207908570813112,
+      "peak_jy_per_pixel": 0.05322295523768626,
+      "min_jy_per_pixel": 2.7943381186763387e-18,
+      "centroid_ra_uas": -3.942702920736911,
+      "centroid_dec_uas": 4.886273238870871,
+      "centroid_offset_uas": 6.278580451510755,
+      "radial_peak_radius_uas": 8.75,
+      "estimated_ring_diameter_uas": 17.5,
+      "ring_width_uas": 7.5,
+      "central_depression_ratio": 0.024485562060461607,
+      "azimuthal_asymmetry": 770.1959880923304,
+      "clumpiness_score": 5.7648630099675024,
+      "flux_fraction_r_lt_15uas": 0.14899161878857825,
+      "flux_fraction_r_gt_50uas": 0.21265338213500976,
+      "compact90_radius_uas": 55.77644044000972,
+      "background_rms_jy_per_pixel": 0.00022533424725500265,
+      "dynamic_range_peak_to_outer_rms": 236.1955889352929,
+      "chi2_amp": 6.03390724649556,
+      "chi2_cphase": 1.499955389639479,
+      "chi2_logcamp": 0.7032941051431656
+    }
+  },
+  "baseline_models": {
+    "gaussian": {
+      "original_obs_chisq": {
+        "amp": 921.6034133347663,
+        "cphase": 30.07134313717361,
+        "logcamp": 27.847891947371153
+      },
+      "final_obs_chisq": {
+        "amp": 921.6034133347663,
+        "cphase": 30.071343137173614,
+        "logcamp": 27.847891947371153
+      },
+      "image_metrics": {
+        "total_flux_jy": 1.1208142373036987,
+        "peak_jy_per_pixel": 0.0009646602818084519,
+        "min_jy_per_pixel": 9.64660281808452e-09,
+        "centroid_ra_uas": -1.6366842792106169e-15,
+        "centroid_dec_uas": -3.1697613757540526e-15,
+        "centroid_offset_uas": 3.567369143926291e-15,
+        "radial_peak_radius_uas": 1.25,
+        "estimated_ring_diameter_uas": 2.5,
+        "ring_width_uas": 20.0,
+        "central_depression_ratio": NaN,
+        "azimuthal_asymmetry": 1.0048445706492863,
+        "clumpiness_score": 0.06342772886657774,
+        "flux_fraction_r_lt_15uas": 0.32031171727150254,
+        "flux_fraction_r_gt_50uas": 0.013180416175363441,
+        "compact90_radius_uas": 36.41127915907377,
+        "background_rms_jy_per_pixel": 9.993820837879853e-07,
+        "dynamic_range_peak_to_outer_rms": 965.2567295904222
+      },
+      "reconstruction_beats_baseline_closure": true
+    },
+    "ring": {
+      "original_obs_chisq": {
+        "amp": 1336.630640914619,
+        "cphase": 76.72371695799642,
+        "logcamp": 1.6481954376623749
+      },
+      "final_obs_chisq": {
+        "amp": 1336.6306409146193,
+        "cphase": 76.72371695799642,
+        "logcamp": 1.6481954376623753
+      },
+      "image_metrics": {
+        "total_flux_jy": 1.1207908570813114,
+        "peak_jy_per_pixel": 0.0017621844858965714,
+        "min_jy_per_pixel": 2.727940519414996e-106,
+        "centroid_ra_uas": 2.5483932113985577,
+        "centroid_dec_uas": -2.6239239089813555,
+        "centroid_offset_uas": 3.657770446600805,
+        "radial_peak_radius_uas": 18.75,
+        "estimated_ring_diameter_uas": 37.5,
+        "ring_width_uas": 12.5,
+        "central_depression_ratio": 0.049473251352232364,
+        "azimuthal_asymmetry": 2.230266059295848,
+        "clumpiness_score": 0.4741313696958377,
+        "flux_fraction_r_lt_15uas": 0.13121885768164734,
+        "flux_fraction_r_gt_50uas": 7.390758472250646e-11,
+        "compact90_radius_uas": 26.69344746704836,
+        "background_rms_jy_per_pixel": 5.378762375879116e-18,
+        "dynamic_range_peak_to_outer_rms": 327618950745812.9
+      },
+      "reconstruction_beats_baseline_closure": true
+    },
+    "crescent": {
+      "original_obs_chisq": {
+        "amp": 4489.230259805178,
+        "cphase": 52.62030945695912,
+        "logcamp": 4.096035570240296
+      },
+      "final_obs_chisq": {
+        "amp": 4489.230259805179,
+        "cphase": 52.620309456959106,
+        "logcamp": 4.096035570240296
+      },
+      "image_metrics": {
+        "total_flux_jy": 1.1207908570813112,
+        "peak_jy_per_pixel": 0.0025044963146692305,
+        "min_jy_per_pixel": 1.0920994247052392e-106,
+        "centroid_ra_uas": 6.416131038981197,
+        "centroid_dec_uas": -5.8390828227030225,
+        "centroid_offset_uas": 8.67534585591626,
+        "radial_peak_radius_uas": 13.75,
+        "estimated_ring_diameter_uas": 27.5,
+        "ring_width_uas": 12.5,
+        "central_depression_ratio": 0.24676436174714156,
+        "azimuthal_asymmetry": 169.221360397179,
+        "clumpiness_score": 0.849975350266981,
+        "flux_fraction_r_lt_15uas": 0.3436973319488617,
+        "flux_fraction_r_gt_50uas": 2.1074510585657206e-08,
+        "compact90_radius_uas": 27.585260833836887,
+        "background_rms_jy_per_pixel": 7.879483666959476e-15,
+        "dynamic_range_peak_to_outer_rms": 317850308538.7652
+      },
+      "reconstruction_beats_baseline_closure": true
+    },
+    "blurred_prior": {
+      "original_obs_chisq": {
+        "amp": 766.6368950847269,
+        "cphase": 30.071166534497713,
+        "logcamp": 33.82780517605388
+      },
+      "final_obs_chisq": {
+        "amp": 766.6368950847269,
+        "cphase": 30.071166534497713,
+        "logcamp": 33.827805176053886
+      },
+      "image_metrics": {
+        "total_flux_jy": 1.1207995639690198,
+        "peak_jy_per_pixel": 0.000888465495364272,
+        "min_jy_per_pixel": 2.6422748477546386e-09,
+        "centroid_ra_uas": 0.6249059614137317,
+        "centroid_dec_uas": 0.6248938902679995,
+        "centroid_offset_uas": 0.8837419502913137,
+        "radial_peak_radius_uas": 1.25,
+        "estimated_ring_diameter_uas": 2.5,
+        "ring_width_uas": 20.0,
+        "central_depression_ratio": 1.0045342316837231,
+        "azimuthal_asymmetry": 1.0184199640156981,
+        "clumpiness_score": 0.0575552116871058,
+        "flux_fraction_r_lt_15uas": 0.2939077005102711,
+        "flux_fraction_r_gt_50uas": 0.018730866650884467,
+        "compact90_radius_uas": 38.01727105749159,
+        "background_rms_jy_per_pixel": 1.4993230566918895e-06,
+        "dynamic_range_peak_to_outer_rms": 592.5777579413636
+      },
+      "reconstruction_beats_baseline_closure": true
+    }
+  },
+  "validation_table_csv": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\L2V1_M87_2018_111_b1_casa_ne_validation_table.csv",
+  "validation_metrics_json": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\L2V1_M87_2018_111_b1_casa_ne_validation_metrics.json",
+  "artifact_verification": {
+    "fits_exists": true,
+    "validation_table_exists": true,
+    "validation_metrics_exists": true,
+    "required_plot_keys": [
+      "display_png",
+      "unblurred_png",
+      "final_selfcal_amp_uvdist",
+      "final_selfcal_cphase_residuals",
+      "final_selfcal_logcamp_residuals",
+      "original_amp_uvdist",
+      "original_cphase_residuals",
+      "original_logcamp_residuals"
+    ],
+    "missing_required_plot_keys": [],
+    "plot_checks": {
+      "display_png": {
+        "path": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\L2V1_M87_2018_111_b1_casa_ne_recon.png",
+        "ok": true,
+        "bytes": 84377,
+        "shape": [
+          1048,
+          1321,
+          4
+        ],
+        "pixel_std": 0.4784881666996764,
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      "unblurred_png": {
+        "path": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\recon_unblurred_fit_image.png",
+        "ok": true,
+        "bytes": 67511,
+        "shape": [
+          1048,
+          1278,
+          4
+        ],
+        "pixel_std": 0.49358878636283726,
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      "final_selfcal_amp_uvdist": {
+        "path": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\final_selfcal_amp_uvdist_unblurred.png",
+        "ok": true,
+        "bytes": 56815,
+        "shape": [
+          873,
+          1151,
+          4
+        ],
+        "pixel_std": 0.25266373918012175,
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      "final_selfcal_cphase_residuals": {
+        "path": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\final_selfcal_closure_phase_residuals.png",
+        "ok": true,
+        "bytes": 82118,
+        "shape": [
+          796,
+          1611,
+          4
+        ],
+        "pixel_std": 0.15068973175768188,
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      "final_selfcal_logcamp_residuals": {
+        "path": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\final_selfcal_logcamp_residuals.png",
+        "ok": true,
+        "bytes": 66846,
+        "shape": [
+          796,
+          1629,
+          4
+        ],
+        "pixel_std": 0.1328478545910684,
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      "original_amp_uvdist": {
+        "path": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\original_amp_uvdist_unblurred.png",
+        "ok": true,
+        "bytes": 56815,
+        "shape": [
+          873,
+          1151,
+          4
+        ],
+        "pixel_std": 0.25266373918012175,
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      "original_cphase_residuals": {
+        "path": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\original_closure_phase_residuals.png",
+        "ok": true,
+        "bytes": 81692,
+        "shape": [
+          796,
+          1611,
+          4
+        ],
+        "pixel_std": 0.14977937937826366,
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      "original_logcamp_residuals": {
+        "path": "outputs\\20260526_001125_scientific_sweep\\005_f1.1_p40_v160_n128_phase_very_smooth_r0\\plots\\original_logcamp_residuals.png",
+        "ok": true,
+        "bytes": 65923,
+        "shape": [
+          796,
+          1629,
+          4
+        ],
+        "pixel_std": 0.13180281240115874,
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      }
+    },
+    "required_plots_ok": true,
+    "core_artifacts_ok": true
+  }
+}

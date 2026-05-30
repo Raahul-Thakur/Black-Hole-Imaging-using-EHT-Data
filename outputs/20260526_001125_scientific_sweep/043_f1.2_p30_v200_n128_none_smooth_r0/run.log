@@ -1,0 +1,132 @@
+============================================================
+  EHT M87* Multi-Stage RML Imaging Pipeline
+============================================================
+  uvfits  : data_eht_m87_2018\uvfits\L2V1_M87_2018_111_b2_hops_netcal_10s_StokesI.uvfits
+  outdir  : outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0
+  npix    : 128
+  fov     : 200.0 uas
+  flux    : 1.2 Jy
+  prior   : 30.0 uas FWHM
+  selfcal : none
+  log     : outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0\run.log
+============================================================
+Python executable: C:\Users\rahul\Desktop\Series Work\Black Hole Imaging using Event Horizon Telescope Data\venv\Scripts\python.exe
+Local venv Python: venv\Scripts\python.exe
+Importing ehtim/scipy dependencies; first import may take a moment ...
+
+[1/6] Loading uvfits: L2V1_M87_2018_111_b2_hops_netcal_10s_StokesI.uvfits
+Loading uvfits:  data_eht_m87_2018\uvfits\L2V1_M87_2018_111_b2_hops_netcal_10s_StokesI.uvfits
+no IF in uvfits header!
+POLREP_UVFITS: circ
+Number of uvfits Correlation Products: 4
+      Noise rescaling applied.
+U-V flagged 0/4358 visibilities
+      Median short-baseline amplitude : 1.122 Jy
+      (use this as a guide for --flux_jy)
+      Total baselines: 4358, Source: M87
+
+[2/6] Building Gaussian prior image ...
+      Prior FWHM: 30.0 uas  |  Total flux: 1.2 Jy
+      Prior saved: outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0\intermediate\prior_gaussian.fits
+
+[3/6] Stage 1
+      data_terms : {'vis': 100.0}
+      reg_terms  : {'gs': 1.0}
+      maxit=100  ttype=direct  norm_reg=True
+Warning! Specified flux is < 80% of maximum visibility amplitude!
+Initializing imager data products . . .
+==============================
+Imager run 1 
+Warning! Specified flux is < 80% of maximum visibility amplitude!
+Imaging . . .
+time: 48.914183 s
+J: 7081.212971
+chi2_vis : 71.80 
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+==============================
+      Final objective check: J=7081.21
+
+[4/6] Stage 2
+      data_terms : {'amp': 100.0, 'cphase': 50.0, 'logcamp': 50.0}
+      reg_terms  : {'gs': 0.3, 'l1w': 0.003}
+      maxit=200  ttype=direct  norm_reg=True
+Warning! Specified flux is < 80% of maximum visibility amplitude!
+Initializing imager data products . . .
+==============================
+Imager run 1 
+Warning! Specified flux is < 80% of maximum visibility amplitude!
+Imaging . . .
+time: 105.022521 s
+J: 3679.987615
+chi2_amp : 29.98 chi2_cphase : 13.36 chi2_logcamp : 2.14 
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+==============================
+      Final objective check: J=3679.99
+
+[5/6] Stage 3
+      data_terms : {'amp': 100.0, 'cphase': 50.0, 'logcamp': 50.0}
+      reg_terms  : {'gs': 0.1, 'l1w': 0.001}
+      maxit=500  ttype=direct  norm_reg=True
+Warning! Specified flux is < 80% of maximum visibility amplitude!
+Initializing imager data products . . .
+==============================
+Imager run 1 
+Warning! Specified flux is < 80% of maximum visibility amplitude!
+Imaging . . .
+time: 255.708512 s
+J: 1873.661253
+chi2_amp : 16.81 chi2_cphase : 4.54 chi2_logcamp : 2.19 
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+==============================
+      Final objective check: J=1873.66
+
+[5/6] Saving outputs ...
+      FITS : outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0\L2V1_M87_2018_111_b2_hops_ne_recon.fits
+      PNG  : outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0\L2V1_M87_2018_111_b2_hops_ne_recon.png
+
+[6/6] Generating required validation plots ...
+Producing clean visibilities from image with direct FT . . . 
+Adding gain + phase errors to data and applying a priori calibration . . . 
+Warning!: in add_noise, some SEFDs are <= 0!
+NOT recomputing sigmas, which may result in double systematic noise
+      final_selfcal amplitude plot: outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0\plots\final_selfcal_amp_uvdist_unblurred.png
+Producing clean visibilities from image with direct FT . . . 
+Adding gain + phase errors to data and applying a priori calibration . . . 
+Warning!: in add_noise, some SEFDs are <= 0!
+NOT recomputing sigmas, which may result in double systematic noise
+      final_selfcal closure phase residuals: outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0\plots\final_selfcal_closure_phase_residuals.png
+Producing clean visibilities from image with direct FT . . . 
+Adding gain + phase errors to data and applying a priori calibration . . . 
+Warning!: in add_noise, some SEFDs are <= 0!
+NOT recomputing sigmas, which may result in double systematic noise
+      final_selfcal log closure amp residuals: outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0\plots\final_selfcal_logcamp_residuals.png
+Producing clean visibilities from image with direct FT . . . 
+Adding gain + phase errors to data and applying a priori calibration . . . 
+Warning!: in add_noise, some SEFDs are <= 0!
+NOT recomputing sigmas, which may result in double systematic noise
+      original amplitude plot: outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0\plots\original_amp_uvdist_unblurred.png
+Producing clean visibilities from image with direct FT . . . 
+Adding gain + phase errors to data and applying a priori calibration . . . 
+Warning!: in add_noise, some SEFDs are <= 0!
+NOT recomputing sigmas, which may result in double systematic noise
+      original closure phase residuals: outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0\plots\original_closure_phase_residuals.png
+Producing clean visibilities from image with direct FT . . . 
+Adding gain + phase errors to data and applying a priori calibration . . . 
+Warning!: in add_noise, some SEFDs are <= 0!
+NOT recomputing sigmas, which may result in double systematic noise
+      original log closure amp residuals: outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0\plots\original_logcamp_residuals.png
+
+--- Simple model baselines ---
+  gaussian: original chi2 amp=1055, cphase=43.06, logcamp=49.05; final chi2 amp=1055, cphase=43.06, logcamp=49.05
+  ring: original chi2 amp=1480, cphase=91.63, logcamp=3.007; final chi2 amp=1480, cphase=91.63, logcamp=3.007
+  crescent: original chi2 amp=4948, cphase=63.81, logcamp=4.053; final chi2 amp=4948, cphase=63.81, logcamp=4.053
+  blurred_prior: original chi2 amp=890.2, cphase=43.06, logcamp=57.83; final chi2 amp=890.2, cphase=43.06, logcamp=57.83
+      Artifact verification: core=True required_plots=True
+
+--- Validation table (unblurred fit image) ---
+  final_selfcal_obs_unblurred_image: flux=1.11 Jy, peak=0.05413, chi2_amp=16.81, chi2_cphase=4.537, chi2_logcamp=2.19, ring_diam~32.5 uas
+  original_obs_unblurred_image: flux=1.11 Jy, peak=0.05413, chi2_amp=16.81, chi2_cphase=4.537, chi2_logcamp=2.19, ring_diam~32.5 uas
+      Validation CSV : outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0\L2V1_M87_2018_111_b2_hops_ne_validation_table.csv
+
+Done. Outputs: C:\Users\rahul\Desktop\Series Work\Black Hole Imaging using Event Horizon Telescope Data\outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0
+      Metadata JSON : outputs\20260526_001125_scientific_sweep\043_f1.2_p30_v200_n128_none_smooth_r0\run_metadata.json

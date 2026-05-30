@@ -1,0 +1,3 @@
+label,total_flux_jy,peak_jy_per_pixel,chi2_amp,chi2_cphase,chi2_logcamp,estimated_ring_diameter_uas,ring_width_uas,central_depression_ratio,azimuthal_asymmetry,centroid_ra_uas,centroid_dec_uas,centroid_offset_uas,compact90_radius_uas,clumpiness_score,dynamic_range_peak_to_outer_rms
+final_selfcal_obs_unblurred_image,1.1205289,0.11155209,6.7997144,2.4589229,0.78939666,22.5,2.5,0.068904841,2003.9999,2.681126,-1.4102428,3.0293929,52.045076,4.6128489,216.50717
+original_obs_unblurred_image,1.1205289,0.11155209,6.7997144,2.4589229,0.78939666,22.5,2.5,0.068904841,2003.9999,2.681126,-1.4102428,3.0293929,52.045076,4.6128489,216.50717
